@@ -1,0 +1,4 @@
+- [I] Try the SSRF in the PDF export of Kraken with `file://`
+- [?] Does the backup script also run from cron?
+- [*] Write a blog post about wildcard injection
+- [b] https://gtfobins.github.io/gtfobins/tar/

@@ -1,0 +1,9 @@
+{
+  "showLineNumber": false,
+  "readableLineLength": true,
+  "showInlineTitle": true,
+  "promptDelete": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00_inbox",
+  "attachmentFolderPath": "99_archive/attachments"
+}
